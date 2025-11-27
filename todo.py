@@ -6,6 +6,7 @@ while True:
     print("2. View Tasks")
     print("3. Remove Task")
     print("4. Exit")
+    print("5. Clear all tasksgit")
 
     choice = input("Choose an option: ")
 
